@@ -2,7 +2,8 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
 
+// https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
-base:'/gym_website_react/'
+    base: "Responsive_Gym-Website_react/",
+    plugins: [react()],
 })
